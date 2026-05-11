@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.db
+*.pyc
+.venv/
+grad-backend/exports/
+grad-backend/uploads/
+grad-backend/.env
+
+# Node.js
+grad-ui/node_modules/
+grad-ui/dist/
+grad-ui/.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Lingma
+.lingma/
+
+# OS
+.DS_Store
+Thumbs.db
